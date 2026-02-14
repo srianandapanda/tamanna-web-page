@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Will you be my Valentine? 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-pattern" aria-hidden="true"></div>
+
+  <main class="container" id="main-screen">
+    <div class="card">
+      <div class="heart-icon" aria-hidden="true">❤️</div>
+      <h1 class="question">Will you be my Valentine?</h1>
+      <p class="subtitle">You make every day feel like a gift.</p>
+
+      <div class="buttons-wrap">
+        <button type="button" class="btn btn-yes" id="btn-yes">Yes</button>
+        <button type="button" class="btn btn-no" id="btn-no">No</button>
+      </div>
+    </div>
+  </main>
+
+  <main class="container thanks-screen hidden" id="thanks-screen">
+    <div class="hearts-fall" id="hearts-fall" aria-hidden="true"></div>
+    <div class="hearts-pop-wrap" id="hearts-pop-wrap" aria-hidden="true">
+      <span class="heart-pop" data-heart="1">💕</span>
+      <span class="heart-pop" data-heart="2">❤️</span>
+      <span class="heart-pop" data-heart="3">💗</span>
+      <span class="heart-pop" data-heart="4">💖</span>
+      <span class="heart-pop" data-heart="5">💝</span>
+      <span class="heart-pop" data-heart="6">❤️</span>
+    </div>
+    <div class="greeting-card greeting-card--hidden" id="greeting-card">
+      <div class="card-cover" id="card-cover">
+        <span class="card-cover-heart" aria-hidden="true">💕</span>
+        <p class="card-cover-text">For you</p>
+      </div>
+      <div class="card-inside">
+        <div class="card-inside-content">
+          <div class="thanks-hearts" aria-hidden="true">💕</div>
+          <h2 class="thanks-title">Thank you!</h2>
+          <p class="thanks-message" id="thanks-message">
+            <span class="message-line" data-line="1">I'm so happy you said yes.</span>
+            <span class="message-line" data-line="2">You make every day brighter and my heart full—I couldn't imagine anyone else by my side.</span>
+            <span class="message-line" data-line="3">Thank you for being you, and for being mine.</span>
+          </p>
+          <p class="signature">— Sriananda</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
